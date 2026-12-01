@@ -60,6 +60,7 @@ examples/         最小可运行示例
 | 做 B2B / 企业采购 | `b2b/pricing/`、`b2b/customer/` |
 | 做多商户平台 | `marketplace/order-splitting/`、`marketplace/settlement/` |
 | 对接支付 / 写支付回调 | `api/payment-callback/` |
+| 对接物流轨迹查询 | `integration/logistics/` |
 | 对接 ERP / WMS | `integration/erp/`、`integration/wms/` |
 | 上线部署一个商城服务 | `deployment/container-state/` |
 | 做多商户后台的权限与数据隔离 | `security/multi-tenant/` |
@@ -94,6 +95,7 @@ Summary              小结
 | b2b/ | 进行中 · `pricing/price-resolution-and-snapshot.md` |
 | architecture/ | 进行中 · `order-inventory/stock-deduction-boundary.md` |
 | api/ | 进行中 · `payment-callback/payment-callback-idempotency.md` |
+| integration/ | 进行中 · `logistics/express-tracking-integration.md` |
 | deployment/ | 进行中 · `container-state/state-and-upload-paths.md` |
 | database/ | 进行中 · `product/sku-model-and-spec-combination.md` |
 | security/ | 进行中 · `multi-tenant/data-scope-and-permission-boundary.md` |
