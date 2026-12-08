@@ -62,6 +62,7 @@ examples/         最小可运行示例
 | 对接支付 / 写支付回调 | `api/payment-callback/` |
 | 对接物流轨迹查询 | `integration/logistics/` |
 | 对接 ERP / WMS | `integration/erp/`、`integration/wms/` |
+| 做配置 / 菜单缓存 | `redis/cache/` |
 | 上线部署一个商城服务 | `deployment/container-state/` |
 | 做多商户后台的权限与数据隔离 | `security/multi-tenant/` |
 | 线上出问题要排查 | `troubleshooting/` |
@@ -100,6 +101,7 @@ Summary              小结
 | database/ | 进行中 · `product/sku-model-and-spec-combination.md` |
 | security/ | 进行中 · `multi-tenant/data-scope-and-permission-boundary.md` |
 | troubleshooting/ | 进行中 · `amount-consistency/discount-allocation-and-refund-residual.md` |
+| redis/ | 进行中 · `cache/cache-invalidation-and-stampede.md` |
 
 ## 关于来源
 
