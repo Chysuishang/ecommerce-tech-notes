@@ -54,7 +54,7 @@ examples/         最小可运行示例
 | 你的角色 | 建议顺序 |
 | --- | --- |
 | 刚进商城项目的后端开发 | `architecture/` → `database/` → `api/` |
-| 决定模块边界的架构师 | `architecture/` 模块化单体部分 |
+| 决定模块边界的架构师 | `java/modulith/`、`architecture/` |
 | 做订单与库存 | `architecture/order-inventory/` |
 | 做商品与 SKU | `database/product/` |
 | 做 B2B / 企业采购 | `b2b/pricing/`、`b2b/customer/` |
@@ -102,6 +102,7 @@ Summary              小结
 | security/ | 进行中 · `multi-tenant/data-scope-and-permission-boundary.md` |
 | troubleshooting/ | 进行中 · `amount-consistency/discount-allocation-and-refund-residual.md` |
 | redis/ | 进行中 · `cache/cache-invalidation-and-stampede.md` |
+| java/ | 进行中 · `modulith/module-boundary-erosion.md` |
 
 ## 关于来源
 
